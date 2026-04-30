@@ -1,0 +1,17 @@
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\pbo-app.exe
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\pbo-app.deps.json
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\pbo-app.runtimeconfig.json
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\pbo-app.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\pbo-app.pdb
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo_app.Form1.resources
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.csproj.GenerateResource.cache
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.AssemblyInfoInputs.cache
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.AssemblyInfo.cs
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.csproj.CoreCompileInputs.cache
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\refint\pbo-app.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.pdb
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.genruntimeconfig.cache
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\ref\pbo-app.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo_app.Properties.Resources.resources
