@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pbo-app")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4348df434f3def8dd6187d91e9fab55e576ccc8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("pbo-app")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pbo-app")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
