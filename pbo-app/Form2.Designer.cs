@@ -1,4 +1,7 @@
-﻿namespace pbo_app
+﻿using System.Xml.Linq;
+using static System.Net.Mime.MediaTypeNames;
+
+namespace pbo_app
 {
     partial class Form2
     {
@@ -6,6 +9,7 @@
         /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
+
 
         /// <summary>
         /// Clean up any resources being used.
@@ -20,7 +24,9 @@
             base.Dispose(disposing);
         }
 
+
         #region Windows Form Designer generated code
+
 
         /// <summary>
         /// Required method for Designer support - do not modify
@@ -28,33 +34,81 @@
         /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
+            TableUser = new DataGridView();
+            btnTambah = new Button();
+            btnEdit = new Button();
+            btnHapus = new Button();
+            ((System.ComponentModel.ISupportInitialize)TableUser).BeginInit();
             SuspendLayout();
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Poppins SemiBold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(305, 94);
-            label1.Name = "label1";
-            label1.Size = new Size(124, 34);
-            label1.TabIndex = 0;
-            label1.Text = "Dashboard";
-            // 
+
+
+            // TableUser
+            TableUser.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            TableUser.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            TableUser.Location = new Point(12, 60);
+            TableUser.Name = "TableUser";
+            TableUser.RowHeadersVisible = false;
+            TableUser.Size = new Size(776, 350);
+            TableUser.TabIndex = 0;
+            TableUser.ReadOnly = true;
+            TableUser.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            TableUser.MultiSelect = false;
+
+
+            // btnTambah
+            btnTambah.Location = new Point(12, 12);
+            btnTambah.Name = "btnTambah";
+            btnTambah.Size = new Size(120, 35);
+            btnTambah.Text = "Tambah";
+            btnTambah.BackColor = Color.SeaGreen;
+            btnTambah.ForeColor = Color.White;
+            btnTambah.FlatStyle = FlatStyle.Flat;
+            btnTambah.Click += btnTambah_Click;
+
+
+            // btnEdit
+            btnEdit.Location = new Point(145, 12);
+            btnEdit.Name = "btnEdit";
+            btnEdit.Size = new Size(120, 35);
+            btnEdit.Text = "Edit";
+            btnEdit.BackColor = Color.SteelBlue;
+            btnEdit.ForeColor = Color.White;
+            btnEdit.FlatStyle = FlatStyle.Flat;
+            btnEdit.Click += btnEdit_Click;
+
+
+            // btnHapus
+            btnHapus.Location = new Point(278, 12);
+            btnHapus.Name = "btnHapus";
+            btnHapus.Size = new Size(120, 35);
+            btnHapus.Text = "Hapus";
+            btnHapus.BackColor = Color.Crimson;
+            btnHapus.ForeColor = Color.White;
+            btnHapus.FlatStyle = FlatStyle.Flat;
+            btnHapus.Click += btnHapus_Click;
+
+
             // Form2
-            // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(label1);
+            Controls.Add(TableUser);
+            Controls.Add(btnTambah);
+            Controls.Add(btnEdit);
+            Controls.Add(btnHapus);
             Name = "Form2";
-            Text = "Form2";
+            Text = "Dashboard User";
+            ((System.ComponentModel.ISupportInitialize)TableUser).EndInit();
             ResumeLayout(false);
-            PerformLayout();
         }
+
 
         #endregion
 
-        private Label label1;
+
+        private DataGridView TableUser;
+        private Button btnTambah;
+        private Button btnEdit;
+        private Button btnHapus;
     }
 }

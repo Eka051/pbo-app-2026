@@ -17,3 +17,9 @@ C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows
 C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo_app.Properties.Resources.resources
 C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo_app.Form2.resources
 C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.sourcelink.json
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.csproj.AssemblyReference.cache
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\bin\Debug\net10.0-windows\Npgsql.dll
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo-app.csproj.Up2Date
+C:\Users\Dian Eka Raharjo\Source\Repos\pbo-app\pbo-app\obj\Debug\net10.0-windows\pbo_app.Form3.resources

@@ -1,8 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "Rzc6ySzHJoc=",
+  "dgSpecHash": "mm7/hG4ph0o=",
   "success": true,
   "projectFilePath": "C:\\Users\\Dian Eka Raharjo\\Source\\Repos\\pbo-app\\pbo-app\\pbo-app.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Dian Eka Raharjo\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.0\\microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Dian Eka Raharjo\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.0\\microsoft.extensions.logging.abstractions.10.0.0.nupkg.sha512",
+    "C:\\Users\\Dian Eka Raharjo\\.nuget\\packages\\npgsql\\10.0.2\\npgsql.10.0.2.nupkg.sha512"
+  ],
   "logs": []
 }
